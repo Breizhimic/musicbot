@@ -1,0 +1,76 @@
+{
+  "name": "fantasy_combat",
+  "created": "2026-09-15T08:54:15",
+  "tags": [
+    "fantasy",
+    "intense"
+  ],
+  "source": {
+    "from": "palette réactive fantasy/intense"
+  },
+  "params": {
+    "title": "Charge des gardiens",
+    "tempo": 138.0,
+    "beats_per_bar": 4,
+    "key": "A",
+    "mode": "aeolian",
+    "energy": 0.88,
+    "tension": 0.6,
+    "brightness": 0.55,
+    "density": 0.75,
+    "swing": 0.0,
+    "groove": "tribal",
+    "progression": "epic",
+    "harmonic_rhythm": 1,
+    "dynamics": "build",
+    "reverb": 0.5,
+    "delay": 0.0,
+    "sidechain": 0.0,
+    "loop_bars": 8,
+    "seed": 14,
+    "tracks": [
+      {
+        "role": "pad",
+        "instrument": "brass",
+        "volume": 0.6,
+        "density": 0.6,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "texture",
+        "instrument": "choir",
+        "volume": 0.45,
+        "density": 0.5,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "arp",
+        "instrument": "pizzicato",
+        "volume": 0.5,
+        "density": 0.75,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "bass",
+        "instrument": "contrabass",
+        "volume": 0.65,
+        "density": 0.7,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "drums",
+        "instrument": "cinematic_kit",
+        "volume": 0.8,
+        "density": 0.8,
+        "octave": 0,
+        "pan": 0.0
+      }
+    ],
+    "notes": ""
+  },
+  "variations": []
+}

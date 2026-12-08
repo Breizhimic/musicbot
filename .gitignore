@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+third_party/
+exports/
+config/calibration.json
+config/settings.json
+*.tmp
+.env
+.claude/
+*.log
+logs/

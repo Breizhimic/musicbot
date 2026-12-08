@@ -1,0 +1,76 @@
+{
+  "name": "cyber_bar",
+  "created": "2026-09-15T08:54:23",
+  "tags": [
+    "cyberpunk",
+    "gentle"
+  ],
+  "source": {
+    "from": "palette réactive cyberpunk/gentle"
+  },
+  "params": {
+    "title": "Bar du district 9",
+    "tempo": 84.0,
+    "beats_per_bar": 4,
+    "key": "F",
+    "mode": "dorian",
+    "energy": 0.4,
+    "tension": 0.35,
+    "brightness": 0.45,
+    "density": 0.45,
+    "swing": 0.18,
+    "groove": "halftime",
+    "progression": "cyber_loop",
+    "harmonic_rhythm": 2,
+    "dynamics": "flat",
+    "reverb": 0.55,
+    "delay": 0.3,
+    "sidechain": 0.0,
+    "loop_bars": 16,
+    "seed": 22,
+    "tracks": [
+      {
+        "role": "pad",
+        "instrument": "fm_keys",
+        "volume": 0.5,
+        "density": 0.4,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "bass",
+        "instrument": "sub_bass",
+        "volume": 0.6,
+        "density": 0.4,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "lead",
+        "instrument": "saw_lead",
+        "volume": 0.45,
+        "density": 0.3,
+        "octave": 0,
+        "pan": 0.2
+      },
+      {
+        "role": "drums",
+        "instrument": "808_kit",
+        "volume": 0.6,
+        "density": 0.35,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "texture",
+        "instrument": "noise_texture",
+        "volume": 0.25,
+        "density": 0.4,
+        "octave": 0,
+        "pan": 0.0
+      }
+    ],
+    "notes": ""
+  },
+  "variations": []
+}

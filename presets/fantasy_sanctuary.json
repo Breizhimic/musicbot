@@ -1,0 +1,68 @@
+{
+  "name": "fantasy_sanctuary",
+  "created": "2026-09-15T08:54:05",
+  "tags": [
+    "fantasy",
+    "ambient"
+  ],
+  "source": {
+    "from": "palette réactive fantasy/ambient"
+  },
+  "params": {
+    "title": "Clairière endormie",
+    "tempo": 62.0,
+    "beats_per_bar": 4,
+    "key": "D",
+    "mode": "lydian",
+    "energy": 0.18,
+    "tension": 0.2,
+    "brightness": 0.55,
+    "density": 0.3,
+    "swing": 0.0,
+    "groove": "none",
+    "progression": "static_drone",
+    "harmonic_rhythm": 4,
+    "dynamics": "swell",
+    "reverb": 0.75,
+    "delay": 0.1,
+    "sidechain": 0.0,
+    "loop_bars": 16,
+    "seed": 11,
+    "tracks": [
+      {
+        "role": "pad",
+        "instrument": "slow_strings",
+        "volume": 0.55,
+        "density": 0.25,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "bells",
+        "instrument": "celesta",
+        "volume": 0.4,
+        "density": 0.25,
+        "octave": 0,
+        "pan": 0.3
+      },
+      {
+        "role": "texture",
+        "instrument": "voice_oohs",
+        "volume": 0.35,
+        "density": 0.3,
+        "octave": 0,
+        "pan": -0.2
+      },
+      {
+        "role": "lead",
+        "instrument": "flute",
+        "volume": 0.45,
+        "density": 0.15,
+        "octave": 0,
+        "pan": 0.1
+      }
+    ],
+    "notes": ""
+  },
+  "variations": []
+}

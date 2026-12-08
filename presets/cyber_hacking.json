@@ -1,0 +1,76 @@
+{
+  "name": "cyber_hacking",
+  "created": "2026-09-15T08:54:33",
+  "tags": [
+    "cyberpunk",
+    "intense"
+  ],
+  "source": {
+    "from": "palette réactive cyberpunk/intense"
+  },
+  "params": {
+    "title": "Intrusion ICE",
+    "tempo": 148.0,
+    "beats_per_bar": 4,
+    "key": "F",
+    "mode": "phrygian",
+    "energy": 0.9,
+    "tension": 0.7,
+    "brightness": 0.6,
+    "density": 0.8,
+    "swing": 0.0,
+    "groove": "breakbeat",
+    "progression": "chromatic_tension",
+    "harmonic_rhythm": 1,
+    "dynamics": "build",
+    "reverb": 0.3,
+    "delay": 0.35,
+    "sidechain": 0.3,
+    "loop_bars": 8,
+    "seed": 24,
+    "tracks": [
+      {
+        "role": "bass",
+        "instrument": "reese_bass",
+        "volume": 0.75,
+        "density": 0.8,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "arp",
+        "instrument": "acid_bass",
+        "volume": 0.45,
+        "density": 0.8,
+        "octave": 1,
+        "pan": 0.25
+      },
+      {
+        "role": "pad",
+        "instrument": "dark_pad",
+        "volume": 0.45,
+        "density": 0.3,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "drums",
+        "instrument": "industrial_kit",
+        "volume": 0.8,
+        "density": 0.8,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "texture",
+        "instrument": "noise_texture",
+        "volume": 0.3,
+        "density": 0.6,
+        "octave": 0,
+        "pan": 0.0
+      }
+    ],
+    "notes": ""
+  },
+  "variations": []
+}

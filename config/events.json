@@ -1,0 +1,10 @@
+{
+  "exploration": {"preset": "fantasy_exploration", "transition": "crossfade", "bars": 4},
+  "combat_start": {"preset": "fantasy_combat", "transition": "crossfade", "bars": 1},
+  "boss_defeated": {"stinger": "victory", "then": "fantasy_exploration", "transition": "crossfade"},
+  "danger_near": {"stinger": "danger"},
+  "player_died": {"stinger": "defeat"},
+  "enter_city": {"preset": "cyber_city_rain", "transition": "crossfade", "bars": 4},
+  "hacking": {"preset": "cyber_hacking", "transition": "crossfade", "bars": 2},
+  "silence": {"stop": true, "bars": 4}
+}

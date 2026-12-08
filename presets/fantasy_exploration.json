@@ -1,0 +1,281 @@
+{
+  "name": "fantasy_exploration",
+  "created": "2026-09-15T08:54:10",
+  "tags": [
+    "fantasy",
+    "gentle"
+  ],
+  "source": {
+    "from": "palette réactive fantasy/gentle"
+  },
+  "params": {
+    "title": "Sentier des fées",
+    "tempo": 80.0,
+    "beats_per_bar": 4,
+    "key": "D",
+    "mode": "dorian",
+    "energy": 0.42,
+    "tension": 0.3,
+    "brightness": 0.55,
+    "density": 0.45,
+    "swing": 0.0,
+    "groove": "none",
+    "progression": "modal_vamp",
+    "harmonic_rhythm": 2,
+    "dynamics": "swell",
+    "reverb": 0.6,
+    "delay": 0.1,
+    "sidechain": 0.0,
+    "loop_bars": 16,
+    "seed": 12,
+    "tracks": [
+      {
+        "role": "pad",
+        "instrument": "strings",
+        "volume": 0.5,
+        "density": 0.3,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "arp",
+        "instrument": "harp",
+        "volume": 0.55,
+        "density": 0.45,
+        "octave": 0,
+        "pan": -0.35
+      },
+      {
+        "role": "lead",
+        "instrument": "flute",
+        "volume": 0.6,
+        "density": 0.4,
+        "octave": 0,
+        "pan": 0.2
+      },
+      {
+        "role": "bass",
+        "instrument": "cello",
+        "volume": 0.5,
+        "density": 0.3,
+        "octave": 0,
+        "pan": 0.0
+      }
+    ],
+    "notes": ""
+  },
+  "variations": [
+    {
+      "id": 1,
+      "seed": 686579304,
+      "strength": 0.6,
+      "changes": [
+        "seed 12 -> 686579304",
+        "density 0.45 -> 0.357",
+        "brightness 0.55 -> 0.608",
+        "tension 0.3 -> 0.254",
+        "energy 0.42 -> 0.385",
+        "pad: strings -> fiddle",
+        "pad.density 0.3 -> 0.201",
+        "arp.density 0.45 -> 0.337",
+        "lead: flute -> clarinet",
+        "bass.density 0.3 -> 0.352"
+      ],
+      "params": {
+        "title": "Sentier des fées",
+        "tempo": 80.0,
+        "beats_per_bar": 4,
+        "key": "D",
+        "mode": "dorian",
+        "energy": 0.385,
+        "tension": 0.254,
+        "brightness": 0.608,
+        "density": 0.357,
+        "swing": 0.0,
+        "groove": "none",
+        "progression": "modal_vamp",
+        "harmonic_rhythm": 2,
+        "dynamics": "swell",
+        "reverb": 0.6,
+        "delay": 0.1,
+        "sidechain": 0.0,
+        "loop_bars": 16,
+        "seed": 686579304,
+        "tracks": [
+          {
+            "role": "pad",
+            "instrument": "fiddle",
+            "volume": 0.5,
+            "density": 0.201,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "arp",
+            "instrument": "harp",
+            "volume": 0.55,
+            "density": 0.337,
+            "octave": 0,
+            "pan": -0.35
+          },
+          {
+            "role": "lead",
+            "instrument": "clarinet",
+            "volume": 0.6,
+            "density": 0.424,
+            "octave": 0,
+            "pan": 0.2
+          },
+          {
+            "role": "bass",
+            "instrument": "cello",
+            "volume": 0.5,
+            "density": 0.352,
+            "octave": 0,
+            "pan": 0.0
+          }
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": 2,
+      "seed": 450455978,
+      "strength": 0.6,
+      "changes": [
+        "seed 12 -> 450455978",
+        "density 0.45 -> 0.383",
+        "brightness 0.55 -> 0.571",
+        "tension 0.3 -> 0.356",
+        "energy 0.42 -> 0.373",
+        "arp: harp -> nylon_guitar",
+        "arp.density 0.45 -> 0.382",
+        "lead.density 0.4 -> 0.305"
+      ],
+      "params": {
+        "title": "Sentier des fées",
+        "tempo": 80.0,
+        "beats_per_bar": 4,
+        "key": "D",
+        "mode": "dorian",
+        "energy": 0.373,
+        "tension": 0.356,
+        "brightness": 0.571,
+        "density": 0.383,
+        "swing": 0.0,
+        "groove": "none",
+        "progression": "modal_vamp",
+        "harmonic_rhythm": 2,
+        "dynamics": "swell",
+        "reverb": 0.6,
+        "delay": 0.1,
+        "sidechain": 0.0,
+        "loop_bars": 16,
+        "seed": 450455978,
+        "tracks": [
+          {
+            "role": "pad",
+            "instrument": "strings",
+            "volume": 0.5,
+            "density": 0.348,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "arp",
+            "instrument": "nylon_guitar",
+            "volume": 0.55,
+            "density": 0.382,
+            "octave": 0,
+            "pan": -0.35
+          },
+          {
+            "role": "lead",
+            "instrument": "flute",
+            "volume": 0.6,
+            "density": 0.305,
+            "octave": 0,
+            "pan": 0.2
+          },
+          {
+            "role": "bass",
+            "instrument": "cello",
+            "volume": 0.5,
+            "density": 0.266,
+            "octave": 0,
+            "pan": 0.0
+          }
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": 3,
+      "seed": 284027114,
+      "strength": 0.6,
+      "changes": [
+        "seed 12 -> 284027114",
+        "density 0.45 -> 0.524",
+        "brightness 0.55 -> 0.605",
+        "energy 0.42 -> 0.465",
+        "bass.density 0.3 -> 0.191"
+      ],
+      "params": {
+        "title": "Sentier des fées",
+        "tempo": 80.0,
+        "beats_per_bar": 4,
+        "key": "D",
+        "mode": "dorian",
+        "energy": 0.465,
+        "tension": 0.3,
+        "brightness": 0.605,
+        "density": 0.524,
+        "swing": 0.0,
+        "groove": "none",
+        "progression": "modal_vamp",
+        "harmonic_rhythm": 2,
+        "dynamics": "swell",
+        "reverb": 0.6,
+        "delay": 0.1,
+        "sidechain": 0.0,
+        "loop_bars": 16,
+        "seed": 284027114,
+        "tracks": [
+          {
+            "role": "pad",
+            "instrument": "strings",
+            "volume": 0.5,
+            "density": 0.312,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "arp",
+            "instrument": "harp",
+            "volume": 0.55,
+            "density": 0.478,
+            "octave": 0,
+            "pan": -0.35
+          },
+          {
+            "role": "lead",
+            "instrument": "flute",
+            "volume": 0.6,
+            "density": 0.419,
+            "octave": 0,
+            "pan": 0.2
+          },
+          {
+            "role": "bass",
+            "instrument": "cello",
+            "volume": 0.5,
+            "density": 0.191,
+            "octave": 0,
+            "pan": 0.0
+          }
+        ],
+        "notes": ""
+      }
+    }
+  ]
+}

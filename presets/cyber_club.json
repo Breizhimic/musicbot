@@ -1,0 +1,321 @@
+{
+  "name": "cyber_club",
+  "created": "2026-09-15T08:54:29",
+  "tags": [
+    "cyberpunk",
+    "active"
+  ],
+  "source": {
+    "from": "palette réactive cyberpunk/active"
+  },
+  "params": {
+    "title": "Autoroute holographique",
+    "tempo": 112.0,
+    "beats_per_bar": 4,
+    "key": "E",
+    "mode": "aeolian",
+    "energy": 0.65,
+    "tension": 0.45,
+    "brightness": 0.6,
+    "density": 0.6,
+    "swing": 0.0,
+    "groove": "fourfloor",
+    "progression": "cyber_loop",
+    "harmonic_rhythm": 2,
+    "dynamics": "flat",
+    "reverb": 0.4,
+    "delay": 0.3,
+    "sidechain": 0.6,
+    "loop_bars": 16,
+    "seed": 23,
+    "tracks": [
+      {
+        "role": "pad",
+        "instrument": "supersaw_pad",
+        "volume": 0.5,
+        "density": 0.3,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "bass",
+        "instrument": "saw_bass",
+        "volume": 0.65,
+        "density": 0.65,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "arp",
+        "instrument": "pluck_synth",
+        "volume": 0.5,
+        "density": 0.65,
+        "octave": 0,
+        "pan": 0.3
+      },
+      {
+        "role": "lead",
+        "instrument": "saw_lead",
+        "volume": 0.5,
+        "density": 0.4,
+        "octave": 0,
+        "pan": -0.2
+      },
+      {
+        "role": "drums",
+        "instrument": "909_kit",
+        "volume": 0.75,
+        "density": 0.6,
+        "octave": 0,
+        "pan": 0.0
+      }
+    ],
+    "notes": ""
+  },
+  "variations": [
+    {
+      "id": 1,
+      "seed": 686579304,
+      "strength": 0.6,
+      "changes": [
+        "seed 23 -> 686579304",
+        "density 0.6 -> 0.507",
+        "brightness 0.6 -> 0.658",
+        "tension 0.45 -> 0.404",
+        "energy 0.65 -> 0.615",
+        "pad: supersaw_pad -> warm_pad",
+        "pad.density 0.3 -> 0.394",
+        "bass: saw_bass -> reese_bass",
+        "bass.density 0.65 -> 0.538",
+        "arp.density 0.65 -> 0.586"
+      ],
+      "params": {
+        "title": "Autoroute holographique",
+        "tempo": 112.0,
+        "beats_per_bar": 4,
+        "key": "E",
+        "mode": "aeolian",
+        "energy": 0.615,
+        "tension": 0.404,
+        "brightness": 0.658,
+        "density": 0.507,
+        "swing": 0.0,
+        "groove": "fourfloor",
+        "progression": "cyber_loop",
+        "harmonic_rhythm": 2,
+        "dynamics": "flat",
+        "reverb": 0.4,
+        "delay": 0.3,
+        "sidechain": 0.6,
+        "loop_bars": 16,
+        "seed": 686579304,
+        "tracks": [
+          {
+            "role": "pad",
+            "instrument": "warm_pad",
+            "volume": 0.5,
+            "density": 0.394,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "bass",
+            "instrument": "reese_bass",
+            "volume": 0.65,
+            "density": 0.538,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "arp",
+            "instrument": "pluck_synth",
+            "volume": 0.5,
+            "density": 0.586,
+            "octave": 0,
+            "pan": 0.3
+          },
+          {
+            "role": "lead",
+            "instrument": "saw_lead",
+            "volume": 0.5,
+            "density": 0.415,
+            "octave": 0,
+            "pan": -0.2
+          },
+          {
+            "role": "drums",
+            "instrument": "909_kit",
+            "volume": 0.75,
+            "density": 0.648,
+            "octave": 0,
+            "pan": 0.0
+          }
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": 2,
+      "seed": 482334539,
+      "strength": 0.6,
+      "changes": [
+        "seed 23 -> 482334539",
+        "density 0.6 -> 0.621",
+        "brightness 0.6 -> 0.674",
+        "tension 0.45 -> 0.361",
+        "energy 0.65 -> 0.679",
+        "bass: saw_bass -> reese_bass",
+        "bass.density 0.65 -> 0.555",
+        "lead: saw_lead -> square_lead",
+        "lead.density 0.4 -> 0.474"
+      ],
+      "params": {
+        "title": "Autoroute holographique",
+        "tempo": 112.0,
+        "beats_per_bar": 4,
+        "key": "E",
+        "mode": "aeolian",
+        "energy": 0.679,
+        "tension": 0.361,
+        "brightness": 0.674,
+        "density": 0.621,
+        "swing": 0.0,
+        "groove": "fourfloor",
+        "progression": "cyber_loop",
+        "harmonic_rhythm": 2,
+        "dynamics": "flat",
+        "reverb": 0.4,
+        "delay": 0.3,
+        "sidechain": 0.6,
+        "loop_bars": 16,
+        "seed": 482334539,
+        "tracks": [
+          {
+            "role": "pad",
+            "instrument": "supersaw_pad",
+            "volume": 0.5,
+            "density": 0.262,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "bass",
+            "instrument": "reese_bass",
+            "volume": 0.65,
+            "density": 0.555,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "arp",
+            "instrument": "pluck_synth",
+            "volume": 0.5,
+            "density": 0.616,
+            "octave": 0,
+            "pan": 0.3
+          },
+          {
+            "role": "lead",
+            "instrument": "square_lead",
+            "volume": 0.5,
+            "density": 0.474,
+            "octave": 0,
+            "pan": -0.2
+          },
+          {
+            "role": "drums",
+            "instrument": "909_kit",
+            "volume": 0.75,
+            "density": 0.609,
+            "octave": 0,
+            "pan": 0.0
+          }
+        ],
+        "notes": ""
+      }
+    },
+    {
+      "id": 3,
+      "seed": 406448197,
+      "strength": 0.6,
+      "changes": [
+        "seed 23 -> 406448197",
+        "density 0.6 -> 0.499",
+        "brightness 0.6 -> 0.55",
+        "tension 0.45 -> 0.473",
+        "energy 0.65 -> 0.687",
+        "pad.density 0.3 -> 0.226",
+        "bass: saw_bass -> acid_bass",
+        "bass.density 0.65 -> 0.585",
+        "arp.density 0.65 -> 0.549",
+        "lead: saw_lead -> square_lead",
+        "drums.density 0.6 -> 0.68",
+        "harmonic_rhythm 2 -> 1"
+      ],
+      "params": {
+        "title": "Autoroute holographique",
+        "tempo": 112.0,
+        "beats_per_bar": 4,
+        "key": "E",
+        "mode": "aeolian",
+        "energy": 0.687,
+        "tension": 0.473,
+        "brightness": 0.55,
+        "density": 0.499,
+        "swing": 0.0,
+        "groove": "fourfloor",
+        "progression": "cyber_loop",
+        "harmonic_rhythm": 1,
+        "dynamics": "flat",
+        "reverb": 0.4,
+        "delay": 0.3,
+        "sidechain": 0.6,
+        "loop_bars": 16,
+        "seed": 406448197,
+        "tracks": [
+          {
+            "role": "pad",
+            "instrument": "supersaw_pad",
+            "volume": 0.5,
+            "density": 0.226,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "bass",
+            "instrument": "acid_bass",
+            "volume": 0.65,
+            "density": 0.585,
+            "octave": 0,
+            "pan": 0.0
+          },
+          {
+            "role": "arp",
+            "instrument": "pluck_synth",
+            "volume": 0.5,
+            "density": 0.549,
+            "octave": 0,
+            "pan": 0.3
+          },
+          {
+            "role": "lead",
+            "instrument": "square_lead",
+            "volume": 0.5,
+            "density": 0.371,
+            "octave": 0,
+            "pan": -0.2
+          },
+          {
+            "role": "drums",
+            "instrument": "909_kit",
+            "volume": 0.75,
+            "density": 0.68,
+            "octave": 0,
+            "pan": 0.0
+          }
+        ],
+        "notes": ""
+      }
+    }
+  ]
+}

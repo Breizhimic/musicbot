@@ -1,0 +1,68 @@
+{
+  "name": "cyber_city_rain",
+  "created": "2026-09-15T08:54:16",
+  "tags": [
+    "cyberpunk",
+    "ambient"
+  ],
+  "source": {
+    "from": "palette réactive cyberpunk/ambient"
+  },
+  "params": {
+    "title": "Néons sous la pluie",
+    "tempo": 70.0,
+    "beats_per_bar": 4,
+    "key": "F",
+    "mode": "aeolian",
+    "energy": 0.2,
+    "tension": 0.35,
+    "brightness": 0.4,
+    "density": 0.3,
+    "swing": 0.0,
+    "groove": "none",
+    "progression": "static_drone",
+    "harmonic_rhythm": 4,
+    "dynamics": "swell",
+    "reverb": 0.7,
+    "delay": 0.35,
+    "sidechain": 0.0,
+    "loop_bars": 16,
+    "seed": 21,
+    "tracks": [
+      {
+        "role": "pad",
+        "instrument": "glass_pad",
+        "volume": 0.5,
+        "density": 0.25,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "texture",
+        "instrument": "noise_texture",
+        "volume": 0.35,
+        "density": 0.5,
+        "octave": 0,
+        "pan": 0.0
+      },
+      {
+        "role": "bells",
+        "instrument": "fm_bell",
+        "volume": 0.35,
+        "density": 0.2,
+        "octave": 0,
+        "pan": 0.3
+      },
+      {
+        "role": "bass",
+        "instrument": "sub_bass",
+        "volume": 0.45,
+        "density": 0.2,
+        "octave": 0,
+        "pan": 0.0
+      }
+    ],
+    "notes": ""
+  },
+  "variations": []
+}

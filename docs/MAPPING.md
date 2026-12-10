@@ -58,7 +58,7 @@ Remplacer une palette sans toucher au code : `musicbot preset save reactive_fant
 
 ## 5. Essais réels (15/09/2026) : micro BIRO UM1, enceinte JBL Charge 5 en Bluetooth
 
-**Calibration** : retard total 530 ms (180 ms annoncés par le pilote MME + 350 ms Bluetooth et air).
+**Calibration** : retard total 530 ms (180 ms annoncées par le pilote MME + 350 ms Bluetooth et air).
 Gain de fuite 0,0018. Salves −45 dB au micro contre −54 dB de fond. Corrélation 0,77.
 
 | Session | Réglage | Observé |
